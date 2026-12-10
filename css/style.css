@@ -399,6 +399,8 @@ body.idle .ctrl { opacity: 0; pointer-events: none; }
 .s-kahoot .join { display: flex; align-items: center; align-self: flex-start; gap: 1.6rem; font: 600 5.6rem/1 var(--f-ui); letter-spacing: -.03em; }
 .s-kahoot .join span { padding: 1.5rem 3rem 1.7rem; border-radius: 99rem; background: var(--surface); }
 .s-kahoot .join .pin { background: var(--b); color: #0f131c; min-width: 30rem; outline: 0; font-family: var(--f-mono); letter-spacing: .12em; text-align: center; }
+.s-kahoot .host { position: absolute; top: var(--py); right: var(--px); display: inline-flex; align-items: center; gap: .8rem; padding: 1.3rem 2.8rem; border: .2rem solid var(--line); border-radius: 99rem; color: var(--ink); font: 500 2.2rem/1 var(--f-ui); text-decoration: none; transition: background-color .2s, color .2s, border-color .2s; }
+.s-kahoot .host:hover, .s-kahoot .host:focus-visible { background: var(--ink); border-color: var(--ink); color: var(--bg); }
 
 /* 23 · sources (band) */
 .s-src .body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.4rem; align-content: start; }

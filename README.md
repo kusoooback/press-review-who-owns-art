@@ -26,6 +26,13 @@ Seule la vidéo de la couverture est chargée depuis le web.
 - `assets/` : images (Ghibli-style IA, Miyazaki, Edmond de Belamy, Perlmutter)
 - `kahoot.md` : les 20 questions du Kahoot final
 
+## Kahoot
+
+Lancer la partie (compte Kahoot connecté) :
+<https://play.kahoot.it/v2/?quizId=4f11ffbd-bd62-42c3-ba75-4f5b064dabd3>
+
+Même lien sur la slide 22 (bouton « Start the game » en haut à droite). Le PIN s'écrit sur la slide (clic dessus). Le quiz est privé : seul le compte propriétaire peut le lancer.
+
 ## Crédits images
 
 - Images « Ghibli-style » : générées par IA, Pixabay (licence libre) et Wikimedia Commons (VulcanSphere, domaine public)
