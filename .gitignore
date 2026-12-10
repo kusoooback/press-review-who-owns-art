@@ -1,0 +1,6 @@
+# Outils locaux / éditeur
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
